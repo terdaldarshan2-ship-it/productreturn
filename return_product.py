@@ -5,12 +5,13 @@ def check_return(days):
         return "Not Eligible"
 
 
-name = input("Enter customer name: ")
-product = input("Enter product name: ")
-days = int(input("Enter days since delivery: "))
+if __name__ == "__main__":
+    name = input("Enter customer name: ")
+    product = input("Enter product name: ")
+    days = int(input("Enter days since delivery: "))
 
-result = check_return(days)
+    result = check_return(days)
 
-print("Customer:", name)
-print("Product:", product)
-print("Return Status:", result)
+    print("Customer:", name)
+    print("Product:", product)
+    print("Return Status:", result)
